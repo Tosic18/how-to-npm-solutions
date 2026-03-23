@@ -1,0 +1,54 @@
+{
+  "name": "how-to-npm",
+  "version": "2.6.0",
+  "description": "A module to teach you how to module.",
+  "keywords": [
+    "workshop",
+    "adventure",
+    "tutorial",
+    "tutor",
+    "npm"
+  ],
+  "homepage": "https://github.com/workshopper/how-to-npm#readme",
+  "bugs": {
+    "url": "https://github.com/workshopper/how-to-npm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/workshopper/how-to-npm.git"
+  },
+  "license": "ISC",
+  "author": "anatolii zubik <i@izs.me> (http://blog.izs.me/)",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "how-to-npm": "index.js"
+  },
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"OK\""
+  },
+  "dependencies": {
+    "concat-stream": "^1.4.7",
+    "mkdirp": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "semver": "^4.2.0",
+    "update-notifier": "^1.0.3",
+    "which": "^1.0.8",
+    "workshopper-adventure": "^5.0.3"
+  },
+  "devDependencies": {
+    "standard": "^7.1.2"
+  },
+  "bundleDependencies": [
+    "workshopper-adventure",
+    "concat-stream",
+    "mkdirp",
+    "rimraf",
+    "semver",
+    "which"
+  ],
+  "preferGlobal": true
+}
